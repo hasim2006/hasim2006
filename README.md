@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
   <!-- PHASE 0: Hero Greeting Header (Same line: Hi there first, then I'm Mohammad Hasim after 4s) -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasim2006/hasim2006/main/header_dark.svg?v=20261010_01">
@@ -33,7 +33,7 @@
 
 <br/>
 
-## ‍ About Me
+## About Me
 
 - **Education:** Pursuing **B.Tech in Computer Science and Engineering** (CSE).
 - **Focus:** Architecting and building high-performance **Full-Stack Web Applications** and **AI/Machine Learning Systems**.
@@ -56,18 +56,18 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://github.com/hasim2006/smartcv-screening">SmartCV Screening AI</a></h3>
-      <p>Automated AI resume screening & candidate-job matching engine powered by Google Gemini API, NLP semantic scoring, and interactive visual analytics.</p>
+      <p>Automated AI resume screening & candidate-job matching engine powered by Google Gemini API, Express, and interactive visual analytics.</p>
       <p>
         <img src="https://img.shields.io/badge/Domain-AI%20%26%20NLP-purple?style=flat-square" />
-        <img src="https://img.shields.io/badge/Stack-Gemini%20API%20%7C%20React%20%7C%20TypeScript-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-Gemini%20API%20%7C%20React%2019%20%7C%20TypeScript-blue?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🚀 <a href="https://github.com/hasim2006/startup-validator">Startup Validator Platform</a></h3>
-      <p>Full-stack crowdsourcing, validation, and analytics platform for scoring startup concepts built with Next.js 14, TypeScript, Prisma ORM, and PostgreSQL.</p>
+      <p>Full-stack crowdsourcing, validation, and analytics platform for scoring startup concepts built with Next.js 14, TypeScript, Prisma ORM, and SQLite.</p>
       <p>
-        <img src="https://img.shields.io/badge/Domain-Full--Stack%20Web-emerald?style=flat-square" />
-        <img src="https://img.shields.io/badge/Stack-Next.js%2014%20%7C%20Prisma%20%7C%20Postgres-blue?style=flat-square" />
+        <a href="https://startup-validator.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-6366F1?style=flat-square" /></a>
+        <img src="https://img.shields.io/badge/Stack-Next.js%2014%20%7C%20Prisma%20%7C%20SQLite-blue?style=flat-square" />
       </p>
     </td>
   </tr>
@@ -84,7 +84,7 @@
       <h3>🌍 <a href="https://github.com/hasim2006/GeoFlux">GeoFlux 3D Cinematic Engine</a></h3>
       <p>3D Cinematic Google Maps Spec Ad & Video Generator engineered with Three.js, procedural camera trajectories, Web Audio API, and real-time routing.</p>
       <p>
-        <img src="https://img.shields.io/badge/Domain-3D%20Graphics-cyan?style=flat-square" />
+        <a href="https://google-maps-3d-ad-generator.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-6366F1?style=flat-square" /></a>
         <img src="https://img.shields.io/badge/Stack-Three.js%20%7C%20Web%20Audio%20%7C%20GLSL-blue?style=flat-square" />
       </p>
     </td>
