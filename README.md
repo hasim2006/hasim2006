@@ -89,8 +89,29 @@
       <h3>🌍 <a href="https://github.com/hasim2006/GeoFlux">GeoFlux 3D Cinematic Engine</a></h3>
       <p>3D Cinematic Google Maps Spec Ad & Video Generator engineered with Three.js, procedural camera trajectories, Web Audio API, and real-time routing.</p>
       <p>
+        <a href="https://github.com/hasim2006/GeoFlux/actions"><img src="https://img.shields.io/github/actions/workflow/status/hasim2006/GeoFlux/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" /></a>
         <a href="https://google-maps-3d-ad-generator.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-6366F1?style=flat-square" /></a>
         <img src="https://img.shields.io/badge/Stack-Three.js%20%7C%20Web%20Audio%20%7C%20GLSL-blue?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📍 <a href="https://github.com/hasim2006/LockPoint">LockPoint Spatial Engine</a></h3>
+      <p>Full-stack spatial computing monorepo for indoor object movement & ARCore/ARKit tracking with Next.js 15, Fastify, Terraform, and Docker.</p>
+      <p>
+        <a href="https://github.com/hasim2006/LockPoint/actions"><img src="https://img.shields.io/github/actions/workflow/status/hasim2006/LockPoint/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" /></a>
+        <a href="https://roomtrace-fnwdw11wn-hasim2006s-projects.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-6366F1?style=flat-square" /></a>
+        <img src="https://img.shields.io/badge/Stack-Next.js%2015%20%7C%20Fastify%20%7C%20TypeScript-blue?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>👁️ <a href="https://github.com/hasim2006/VisionExtract">VisionExtract CV & OCR</a></h3>
+      <p>Real-time computer vision & OCR streaming pipeline over WebSockets with YOLOv8, FastAPI, Docker, and automated synthetic benchmarks.</p>
+      <p>
+        <a href="https://github.com/hasim2006/VisionExtract/actions"><img src="https://img.shields.io/github/actions/workflow/status/hasim2006/VisionExtract/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" /></a>
+        <img src="https://img.shields.io/badge/Domain-Computer%20Vision-purple?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-Python%20%7C%20FastAPI%20%7C%20YOLOv8-blue?style=flat-square" />
       </p>
     </td>
   </tr>
