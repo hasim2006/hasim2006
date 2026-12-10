@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 195" width="100%" role="img" aria-label="GitHub Overview Statistics">
+  <style>
+    text { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+  </style>
+  <rect width="495" height="195" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+  <text x="24" y="36" font-size="17" font-weight="700" fill="#0369A1">GitHub Activity Snapshot</text>
+  <circle cx="28" cy="70" r="3.5" fill="#6D28D9"/><text x="42" y="74" font-size="13.5" fill="#475569">Owned Public Repositories</text><text x="468" y="74" font-size="14" font-weight="700" fill="#0F172A" text-anchor="end">21</text><circle cx="28" cy="98" r="3.5" fill="#6D28D9"/><text x="42" y="102" font-size="13.5" fill="#475569">Total Stars Earned</text><text x="468" y="102" font-size="14" font-weight="700" fill="#0F172A" text-anchor="end">3</text><circle cx="28" cy="126" r="3.5" fill="#6D28D9"/><text x="42" y="130" font-size="13.5" fill="#475569">Total Repository Forks</text><text x="468" y="130" font-size="14" font-weight="700" fill="#0F172A" text-anchor="end">0</text><circle cx="28" cy="154" r="3.5" fill="#6D28D9"/><text x="42" y="158" font-size="13.5" fill="#475569">GitHub Followers</text><text x="468" y="158" font-size="14" font-weight="700" fill="#0F172A" text-anchor="end">7</text>
+</svg>
