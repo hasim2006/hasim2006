@@ -37,7 +37,7 @@
 ## About Me
 
 - **Education:** B.Tech in Computer Science &amp; Engineering at **JAIN (Deemed-to-be University)**, Bengaluru.
-- **Core Focus:** Predictive cyber-defense world models (**PyTorch**), deep intrusion detection (**CapsNet / GNN / Transformers**), real-time computer vision (**YOLOv8 + OCR**), cryptography (**ECC**), and type-safe full-stack systems.
+- **Core Focus:** Predictive cyber-defense world models (**PyTorch**), Zero-Trust AI agent containment (**MCP / OPA Rego / eBPF**), hybrid intrusion detection (**PyTorch + XGBoost + SHAP**), real-time computer vision (**YOLOv8 + OCR**), cryptography (**ECC**), and type-safe full-stack systems.
 - **Engineering Standards:** Server-side RBAC &amp; schema validation (**Zod** / **Pydantic**), automated **GitHub Actions CI/CD**, **Docker** containers, and reproducible benchmarks.
 
 <br/>
@@ -68,17 +68,17 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/hasim2006/PhantomGrid-Predictive-Defense-SIH26153">PhantomGrid — Predictive Cyber Defense (SIH 26153)</a></h3>
-      <p>World Model-driven predictive network defense platform running PyTorch LSTM K-step rollouts, leak-free normalization, MITRE ATT&amp;CK mapping, and gradient XAI attribution.</p>
+      <h3><a href="https://github.com/hasim2006/Inceptrix-3.0">AIRLOCK (Inceptrix-3.0) — Zero-Trust AI Agent Firewall</a></h3>
+      <p>JSON-RPC MCP proxy, OPA Rego taint engine, eBPF LSM / seccomp isolation, ONNX protobuf contracts, and GhostTool deception plane for autonomous AI agents.</p>
       <p>
-        <a href="https://github.com/hasim2006/PhantomGrid-Predictive-Defense-SIH26153/actions"><img src="https://img.shields.io/github/actions/workflow/status/hasim2006/PhantomGrid-Predictive-Defense-SIH26153/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" /></a>
-        <img src="https://img.shields.io/badge/Domain-Cyber%20Defense-red?style=flat-square" />
-        <img src="https://img.shields.io/badge/Stack-PyTorch%20%7C%20Streamlit%20%7C%20XAI-blue?style=flat-square" />
+        <a href="https://github.com/hasim2006/Inceptrix-3.0/actions"><img src="https://img.shields.io/github/actions/workflow/status/hasim2006/Inceptrix-3.0/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" /></a>
+        <img src="https://img.shields.io/badge/Domain-AI%20Security-red?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-MCP%20%7C%20OPA%20Rego%20%7C%20eBPF-blue?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/hasim2006/Threatora">Threatora — Hybrid Deep Intrusion Detection</a></h3>
-      <p>Research-grade multi-model cyber attack detection framework integrating Autoencoders, Capsule Networks, Graph Transformers, XGBoost, and SHAP explanations.</p>
+      <h3><a href="https://github.com/hasim2006/Threatora">Threatora — Hybrid Intrusion Detection</a></h3>
+      <p>Multi-model network attack detection framework combining PyTorch (linear spatial projection, LSTM, capsule squash), Autoencoders, XGBoost, and SHAP explanations.</p>
       <p>
         <a href="https://github.com/hasim2006/Threatora/actions"><img src="https://img.shields.io/github/actions/workflow/status/hasim2006/Threatora/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" /></a>
         <img src="https://img.shields.io/badge/Domain-Deep%20Learning%20IDS-purple?style=flat-square" />
@@ -146,6 +146,26 @@
       </p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/hasim2006/PhantomGrid-Predictive-Defense-SIH26153">PhantomGrid — Predictive Cyber Defense (SIH 26153)</a></h3>
+      <p>World Model-driven predictive network defense platform running PyTorch LSTM K-step rollouts, leak-free normalization, MITRE ATT&amp;CK mapping, and gradient XAI attribution.</p>
+      <p>
+        <a href="https://github.com/hasim2006/PhantomGrid-Predictive-Defense-SIH26153/actions"><img src="https://img.shields.io/github/actions/workflow/status/hasim2006/PhantomGrid-Predictive-Defense-SIH26153/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" /></a>
+        <img src="https://img.shields.io/badge/Domain-Cyber%20Defense-red?style=flat-square" />
+        <img src="https://img.shields.io/badge/Stack-PyTorch%20%7C%20Streamlit%20%7C%20XAI-blue?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/hasim2006/SEO-Agent">SEO Gap Agent — Autonomous Content Intelligence</a></h3>
+      <p>Competitor content gap analysis agent with SSRF-guarded server crawler, keyword/heading extraction, and Google Gemini synthesis.</p>
+      <p>
+        <a href="https://github.com/hasim2006/SEO-Agent/actions"><img src="https://img.shields.io/github/actions/workflow/status/hasim2006/SEO-Agent/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white" /></a>
+        <a href="https://seo-gap-agent.vercel.app/"><img src="https://img.shields.io/badge/Live%20Demo-Vercel-6366F1?style=flat-square" /></a>
+        <img src="https://img.shields.io/badge/Stack-React%2019%20%7C%20TypeScript%20%7C%20SSRF%20Guard-blue?style=flat-square" />
+      </p>
+    </td>
+  </tr>
 </table>
 
 <br/>
@@ -153,18 +173,19 @@
 ## GitHub Contributions &amp; Self-Hosted Analytics
 
 <div align="center">
+  <!-- Live Auto-Updated Profile Stats & Languages (output branch, refreshed every 6h) -->
   <a href="https://github.com/hasim2006" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasim2006/hasim2006/main/assets/stats-dark.svg?v=20261210" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hasim2006/hasim2006/main/assets/stats-light.svg?v=20261210" />
-      <img width="49%" src="https://raw.githubusercontent.com/hasim2006/hasim2006/main/assets/stats-dark.svg?v=20261210" alt="GitHub Stats" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasim2006/hasim2006/output/stats-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hasim2006/hasim2006/output/stats-light.svg" />
+      <img width="49%" src="https://raw.githubusercontent.com/hasim2006/hasim2006/output/stats-dark.svg" alt="GitHub Stats" />
     </picture>
   </a>
   <a href="https://github.com/hasim2006" target="_blank">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasim2006/hasim2006/main/assets/langs-dark.svg?v=20261210" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hasim2006/hasim2006/main/assets/langs-light.svg?v=20261210" />
-      <img width="49%" src="https://raw.githubusercontent.com/hasim2006/hasim2006/main/assets/langs-dark.svg?v=20261210" alt="Top Languages" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hasim2006/hasim2006/output/langs-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hasim2006/hasim2006/output/langs-light.svg" />
+      <img width="49%" src="https://raw.githubusercontent.com/hasim2006/hasim2006/output/langs-dark.svg" alt="Top Languages" />
     </picture>
   </a>
 

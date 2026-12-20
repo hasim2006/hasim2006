@@ -32,8 +32,8 @@
     <rect x="316" y="138" width="268" height="98" rx="10" fill="#111A2E" stroke="#1E293B" stroke-width="1.2"/>
     <rect x="316" y="138" width="268" height="4" rx="2" fill="#A78BFA"/>
     <text x="332" y="164" font-size="10.5" font-weight="700" fill="#A78BFA" letter-spacing="1.0">DEEP INTRUSION DETECTION</text>
-    <text x="332" y="190" font-size="15.5" font-weight="700" fill="#F8FAFC">Threatora · IntrusionX</text>
-    <text x="332" y="214" font-size="11.5" fill="#94A3B8">CapsNet · GNN · Transformer · SHAP</text>
+    <text x="332" y="190" font-size="15.5" font-weight="700" fill="#F8FAFC">AIRLOCK · Threatora</text>
+    <text x="332" y="214" font-size="11.5" fill="#94A3B8">MCP/OPA/eBPF · PyTorch + XGBoost + SHAP</text>
   </g>
   <g>
     <rect x="596" y="138" width="268" height="98" rx="10" fill="#111A2E" stroke="#1E293B" stroke-width="1.2"/>
